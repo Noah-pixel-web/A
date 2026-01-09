@@ -1,0 +1,737 @@
+{
+  "version": 1,
+  "updated_at": "",
+  "orange_bleue": {
+    "name": "L’Orange Bleue – Sant Andreu",
+    "lat": 41.4305,
+    "lng": 2.184,
+    "address": "Avinguda dels Quinze, Barcelone",
+    "offers": [
+      {
+        "f": "Abonnement mensuel",
+        "p": "≈ 45 € / 4 semaines",
+        "a": "Salle + cours collectifs",
+        "r": "Segment mid-range"
+      },
+      {
+        "f": "Abonnement annuel",
+        "p": "≈ 29,90 € / mois",
+        "a": "Salle + cours collectifs",
+        "r": "Engagement 12 mois"
+      },
+      {
+        "f": "Frais d’inscription",
+        "p": "≈ 49 €",
+        "a": "Carte membre",
+        "r": "Souvent offerts en promotion"
+      },
+      {
+        "f": "Cours collectifs Yako Pump",
+        "p": "Inclus",
+        "a": "Renforcement musculaire",
+        "r": "Exclusivité Orange Bleue"
+      },
+      {
+        "f": "Cours collectifs Yako Biking",
+        "p": "Inclus",
+        "a": "Cycling indoor",
+        "r": "Coach présentiel"
+      },
+      {
+        "f": "Cours collectifs Yako Yoga",
+        "p": "Inclus",
+        "a": "Souplesse & mobilité",
+        "r": "Programme renouvelé"
+      },
+      {
+        "f": "Accès libre plateau",
+        "p": "Inclus",
+        "a": "Musculation / cardio",
+        "r": "Horaires d’ouverture"
+      },
+      {
+        "f": "Horaires semaine",
+        "p": "07h00 – 23h00",
+        "a": "Accès large",
+        "r": "Public actif"
+      },
+      {
+        "f": "Horaires week-end",
+        "p": "Variables",
+        "a": "Accès salle",
+        "r": "Selon jour"
+      },
+      {
+        "f": "Coaching permanent",
+        "p": "Inclus",
+        "a": "Coach présent",
+        "r": "Différenciation clé"
+      },
+      {
+        "f": "Programme personnalisé",
+        "p": "Inclus",
+        "a": "Bilan + suivi",
+        "r": "Mis à jour"
+      },
+      {
+        "f": "Positionnement",
+        "p": "Mid-market",
+        "a": "Prix / service équilibré",
+        "r": "Entre low-cost et premium"
+      }
+    ]
+  },
+  "gyms": [
+    {
+      "name": "BDIR Alcúdia",
+      "lat": 41.4402,
+      "lng": 2.1897,
+      "address": "Carrer d’Alcúdia, Barcelona",
+      "offers": [
+        {
+          "f": "🏋️‍♂️ Abonnement standard (1 club)",
+          "p": "≈ 45 €/mois",
+          "a": "Accès au club Alcúdia (fitness, machines, cours dirigés, activités)",
+          "r": "Tarif de base constaté pour accès complet au club local (Barcelona Lifestyle)"
+        },
+        {
+          "f": "💸 Tarif promo (ex. post Facebook)",
+          "p": "≈ 39,99 €/mois",
+          "a": "Même inclusions",
+          "r": "Offre ponctuelle avec matrícula gratuite possible (facebook.com)"
+        },
+        {
+          "f": "💰 Tarif “quota 1 club” estimation officielle",
+          "p": "≈ 39,80 €/mois",
+          "a": "Accès gym + cours",
+          "r": "Tarif public dans certaines promotions des clubs DiR (COVB)"
+        },
+        {
+          "f": "📆 Tarif long engagement",
+          "p": "≈ 28,80 €/mois",
+          "a": "Paiement anticipé 6 mois ou annuel",
+          "r": "Prix réduit si engagement long et paiement anticipé (exemples fréquents chez DiR) (TUGIMNASIO.ES)"
+        },
+        {
+          "f": "💸 Frais de gestion / carte d’accès",
+          "p": "≈ 2 €",
+          "a": "Frais administratifs par mois",
+          "r": "Variable selon club DiR (COVB)"
+        }
+      ],
+      "excerpts": []
+    },
+    {
+      "name": "CEM Cotxeres Borbó",
+      "lat": 41.4309,
+      "lng": 2.1719,
+      "address": "Cotxeres Borbó – à confirmer",
+      "offers": [
+        {
+          "f": "Abonnement mensuel général (gym + activités dirigées)",
+          "p": "❓ À demander sur place",
+          "a": "Salle de fitness, activités groupées (body-pump, yoga, etc.)",
+          "r": "Pas de prix officiel en ligne accessible"
+        },
+        {
+          "f": "Accès piscine",
+          "p": "❓ À confirmer à la réception",
+          "a": "Piscine couverte de natation + piscine d’apprentissage",
+          "r": "Généralement inclus avec abonnement complet"
+        },
+        {
+          "f": "Frais de carte / inscription",
+          "p": "❓ Variable selon promo",
+          "a": "Carte d’accès au centre",
+          "r": "Souvent réduits ou offerts avec promo"
+        },
+        {
+          "f": "Entrée ponctuelle (journée)",
+          "p": "❓ À demander sur place",
+          "a": "Accès temporaire",
+          "r": "Souvent disponible à un tarif journalier"
+        }
+      ],
+      "excerpts": []
+    },
+    {
+      "name": "Club Esports Fabra Gym",
+      "lat": 41.4335,
+      "lng": 2.1831,
+      "address": "Carrer de Sant Antoni Maria Claret – à confirmer",
+      "offers": [
+        {
+          "f": "(données à compléter)",
+          "p": "",
+          "a": "",
+          "r": ""
+        }
+      ],
+      "excerpts": []
+    },
+    {
+      "name": "Club Natació Sant Andreu",
+      "lat": 41.4381,
+      "lng": 2.1872,
+      "address": "Carrer de Santa Coloma, Barcelona",
+      "offers": [
+        {
+          "f": "Abonnement mensuel piscine / gym (1 mois)",
+          "p": "≈ 48,80 €",
+          "a": "Piscine + gym + activités",
+          "r": "Prix indicatif pour 1 mois d’accès à la salle + piscine (référence CEM Sant Andreu) (Club Natació Sant Andreu)"
+        },
+        {
+          "f": "Abonnement 2 mois",
+          "p": "≈ 82,20 €",
+          "a": "Idem",
+          "r": "Offre pack temps prolongé (Club Natació Sant Andreu)"
+        },
+        {
+          "f": "Abonnement 3 mois",
+          "p": "≈ 110,30 €",
+          "a": "Idem",
+          "r": "Offre pack prolongé (Club Natació Sant Andreu)"
+        },
+        {
+          "f": "Entrée ponctuelle adulte",
+          "p": "≈ 7,40 €",
+          "a": "1 journée piscine & gym",
+          "r": "Accès ponctuel sans abonnement (Time Out Global)"
+        },
+        {
+          "f": "Entrée ponctuelle enfant / senior",
+          "p": "≈ 5,05 €",
+          "a": "1 journée",
+          "r": "Tarif réduit (Time Out Global)"
+        },
+        {
+          "f": "Soci à / abonnement club (réduit)",
+          "p": "Adult (mensuel) ≈ 45,14 €",
+          "a": "Tout le club (piscine + sports)",
+          "r": "Tarif pour les membres du club (plus complet) (Club Natació Sant Andreu)"
+        },
+        {
+          "f": "Soci juvenil (15-17 ans)",
+          "p": "≈ 32,91 €",
+          "a": "Accès installations",
+          "r": "Tarif réduit jeunes (Club Natació Sant Andreu)"
+        },
+        {
+          "f": "Soci infantil (-14 ans)",
+          "p": "≈ 29,21 €",
+          "a": "Accès installations",
+          "r": "Tarif enfants (Club Natació Sant Andreu)"
+        },
+        {
+          "f": "Entrée non-soci pour journée",
+          "p": "≈ 15 €",
+          "a": "Piscine + gym pour la journée",
+          "r": "Option pour invité sans abonnement (Club Natació Sant Andreu)"
+        }
+      ],
+      "excerpts": []
+    },
+    {
+      "name": "Cobosu Gym Station",
+      "lat": 41.4282,
+      "lng": 2.1813,
+      "address": "Riera d’Horta – à confirmer",
+      "offers": [
+        {
+          "f": "COBOSU Gym Station",
+          "p": "❌ Aucun tarif public trouvé",
+          "a": "📞 Appel / Message / Visite",
+          "r": ""
+        }
+      ],
+      "excerpts": []
+    },
+    {
+      "name": "DIR Maragall",
+      "lat": 41.4279,
+      "lng": 2.1769,
+      "address": "Passeig de Maragall, Barcelona",
+      "offers": [
+        {
+          "f": "🏋️‍♂️ Abonnement mensuel standard",
+          "p": "≈ 48 € / mois",
+          "a": "Accès gym + piscines + cours dirigés",
+          "r": "Prix mensuel sans engagement long (paiement mensuel) (TUGIMNASIO.ES)"
+        },
+        {
+          "f": "💳 Abonnement 6 mois + 4 offerts",
+          "p": "≈ 28,80 € / mois",
+          "a": "Accès complet aux installations",
+          "r": "Paiement unique (≈ 289,97 €) (TUGIMNASIO.ES)"
+        },
+        {
+          "f": "📆 Abonnement annuel",
+          "p": "≈ 28,80 € / mois",
+          "a": "Accès complet",
+          "r": "Paiement annuel (≈ 345,56 €) (TUGIMNASIO.ES)"
+        },
+        {
+          "f": "📅 Abonnement 2 ans (bimensual)",
+          "p": "≈ 24 € / mois",
+          "a": "Accès complet",
+          "r": "Paiement pour 24 mois d’avance (TUGIMNASIO.ES)"
+        },
+        {
+          "f": "🧾 Frais d’inscription",
+          "p": "❓ Variable / parfois gratuit",
+          "a": "Selon promo",
+          "r": "Peut être offert selon période et promo"
+        }
+      ],
+      "excerpts": []
+    },
+    {
+      "name": "Entrena-T 24h Sant Andreu",
+      "lat": 41.4361,
+      "lng": 2.1889,
+      "address": "Gran de Sant Andreu – à confirmer",
+      "offers": [
+        {
+          "f": "Cuota mensual básica",
+          "p": "47,90 €/mois",
+          "a": "Accès 24 h / 7 j, cours dirigés, douche individuelle, routine personnalisée, App Et24h, Wifi, accès jusqu’à 7 clubs",
+          "r": "Paiement mensuel sans engagement (ENTRENA-T)"
+        },
+        {
+          "f": "Cuota ahorro (prépayé)",
+          "p": "39,92 €/mois (paiement unique 479 €)",
+          "a": "Même inclusions que la formule de base",
+          "r": "Pré-paiement annuel – économise ~120 €/an (ENTRENA-T)"
+        },
+        {
+          "f": "Promo Mensuelle (exemple avril)",
+          "p": "≈ 7,18 € (tarif promo)",
+          "a": "Accès 24 h, apps et services similaires",
+          "r": "Promo ponctuelle (matrícula gratuite et réduction) (ENTRENA-T)"
+        }
+      ],
+      "excerpts": []
+    },
+    {
+      "name": "Forus Can Dragó",
+      "lat": 41.4369,
+      "lng": 2.1825,
+      "address": "Can Dragó, Barcelona",
+      "offers": [
+        {
+          "f": "Abonament PLUS Adulto",
+          "p": "≈ 68,60 €/mois",
+          "a": "Salle fitness, >200 cours dirigés, piscine & spa",
+          "r": "Accès complet, 3 invitations/mois, app nutrition & Les Mills incluse (candrago.forus.es)"
+        },
+        {
+          "f": "Abonament PLUS Senior",
+          "p": "≈ 57,18 €/mois",
+          "a": "Idem adulte (+65 ans)",
+          "r": "Accès complet & avantages (candrago.forus.es)"
+        },
+        {
+          "f": "Abonament PLUS Familiar",
+          "p": "≈ 94,84 €/mois",
+          "a": "Salle fitness, piscine/spa, ludothèque & activités familles",
+          "r": "Tarification famille (fils jusqu’à 22 ans gratuits) (candrago.forus.es)"
+        }
+      ],
+      "excerpts": []
+    },
+    {
+      "name": "Gimnàs Puro Impacto",
+      "lat": 41.4298,
+      "lng": 2.1762,
+      "address": "Barcelona – à confirmer",
+      "offers": [
+        {
+          "f": "🏋️‍♂️ Fitness – 1 mois",
+          "p": "45 €/mois",
+          "a": "Salle de pesas & cardio",
+          "r": "+ Matrícula 50 €, total premier paiement ≈ 95 € (Puro impacto - Gimnasio en Barcelona)"
+        },
+        {
+          "f": "🏋️‍♂️ Fitness – 3 mois",
+          "p": "128,25 € (≈ 42,75 €/mois)",
+          "a": "Idem ci-dessus",
+          "r": "Paiement anticipé, matrícula 50 % de réduction (Puro impacto - Gimnasio en Barcelona)"
+        },
+        {
+          "f": "🏋️‍♂️ Fitness – 6 mois",
+          "p": "229,50 € (≈ 38,25 €/mois)",
+          "a": "Idem ci-dessus",
+          "r": "Paiement anticipé, matrícula offerte (Puro impacto - Gimnasio en Barcelona)"
+        },
+        {
+          "f": "🏋️‍♂️ Fitness – 12 mois",
+          "p": "405 € (≈ 33,75 €/mois)",
+          "a": "Idem ci-dessus",
+          "r": "Paiement anticipé, matrícula offerte (Puro impacto - Gimnasio en Barcelona)"
+        },
+        {
+          "f": "🥊 Fight Club Pass – 1 mois",
+          "p": "79 €/mois",
+          "a": "Fitness + Boxeo, Kick, Muay Thai",
+          "r": "+ Matrícula 50 €, premier paiement ≈ 129 € (Puro impacto - Gimnasio en Barcelona)"
+        },
+        {
+          "f": "🥊 Fight Club 3 mois",
+          "p": "225,15 € (≈ 75,05 €/mois)",
+          "a": "Idem ci-dessus",
+          "r": "Paiement anticipé (Puro impacto - Gimnasio en Barcelona)"
+        },
+        {
+          "f": "🥊 Fight Club 6 mois",
+          "p": "402,90 € (≈ 67,15 €/mois)",
+          "a": "Idem ci-dessus",
+          "r": "Paiement anticipé (Puro impacto - Gimnasio en Barcelona)"
+        },
+        {
+          "f": "🥊 Fight Club 12 mois",
+          "p": "711 € (≈ 59,25 €/mois)",
+          "a": "Idem ci-dessus",
+          "r": "Paiement anticipé (Puro impacto - Gimnasio en Barcelona)"
+        },
+        {
+          "f": "🥋 Elite Combat Pass – 1 mois",
+          "p": "119,90 €/mois",
+          "a": "Fitness + Boxeo + MMA + BJJ, etc.",
+          "r": "+ Matricula 50 € premiers paiement ≈ 169,90€ (Puro impacto - Gimnasio en Barcelona)"
+        },
+        {
+          "f": "🥋 Elite Combat 3 mois",
+          "p": "341,71 € (≈ 113,90 €/mois)",
+          "a": "Idem ci-dessus",
+          "r": "Paiement anticipé (Puro impacto - Gimnasio en Barcelona)"
+        },
+        {
+          "f": "🥋 Elite Combat 6 mois",
+          "p": "611,49 € (≈ 101,91 €/mois)",
+          "a": "Idem ci-dessus",
+          "r": "Paiement anticipé (Puro impacto - Gimnasio en Barcelona)"
+        },
+        {
+          "f": "🥋 Elite Combat 12 mois",
+          "p": "1 079,10 € (≈ 89,92 €/mois)",
+          "a": "Idem ci-dessus",
+          "r": "Paiement anticipé (Puro impacto - Gimnasio en Barcelona)"
+        },
+        {
+          "f": "📈 Mantenimiento",
+          "p": "15 €/mois",
+          "a": "Conserver la ficha activa",
+          "r": "Si tu ne peux pas t’entraîner mais veux garder ton niveau / avantages (Puro impacto - Gimnasio en Barcelona)"
+        }
+      ],
+      "excerpts": []
+    },
+    {
+      "name": "Gimnàs Sport Club",
+      "lat": 41.4269,
+      "lng": 2.1795,
+      "address": "Sant Andreu – à confirmer",
+      "offers": [
+        {
+          "f": "Abonnement mensuel",
+          "p": "44 € / mois",
+          "a": "Salle musculation & espace fitness",
+          "r": "Tarif standard pour accès complet 👟(gimnasios.fitness)"
+        },
+        {
+          "f": "Frais d’inscription",
+          "p": "48 € (unique)",
+          "a": "Carte + ouverture d’abonnement",
+          "r": "Coût unique à régler une fois (gimnasios.fitness)"
+        },
+        {
+          "f": "Séance ponctuelle",
+          "p": "15 € / séance",
+          "a": "Entrée unique pour un entraînement",
+          "r": "Si tu ne veux pas t’abonner (gimnasios.fitness)"
+        }
+      ],
+      "excerpts": []
+    },
+    {
+      "name": "Nick Spa & Sport Club",
+      "lat": 41.4388,
+      "lng": 2.1864,
+      "address": "Carrer de Portugal, Barcelona",
+      "offers": [
+        {
+          "f": "Accès limité (créneaux restreints)",
+          "p": "77,95 €/mois",
+          "a": "Gym + installations selon horaires restreints",
+          "r": "Du lun–dim dans les plages 6:30–16:00 / week-end 9:00–20:00 (Nick Spa)"
+        },
+        {
+          "f": "Accès limité (paiement semestriel)",
+          "p": "≈ 70,16 €/mois",
+          "a": "Même que ci-dessus",
+          "r": "Prix réduit si payé sur 6 mois (Nick Spa)"
+        },
+        {
+          "f": "Accès libre (full access)",
+          "p": "99,95 €/mois",
+          "a": "Gym + spa + installations 7j/7 selon horaires 6:30–22:00 / week-end 9:00–20:00 (Nick Spa)",
+          "r": ""
+        },
+        {
+          "f": "Accès libre (paiement semestriel)",
+          "p": "≈ 89,96 €/mois",
+          "a": "Même que ci-dessus",
+          "r": "Prix réduit si payé sur 6 mois (Nick Spa)"
+        },
+        {
+          "f": "Invitations invités",
+          "p": "Incluse",
+          "a": "Jusqu’à 3 invitations",
+          "r": "Inclus avec abonnement (réservation nécessaire) (Nick Spa)"
+        }
+      ],
+      "excerpts": []
+    },
+    {
+      "name": "Pour Club Esports Fabra Gym",
+      "lat": null,
+      "lng": null,
+      "address": "Adresse à renseigner",
+      "offers": [
+        {
+          "f": "Abonnement mensuel",
+          "p": "≈ 50 € / mois",
+          "a": "Salle musculation & fitness",
+          "r": "Tarif indicatif, peut varier selon l’offre"
+        },
+        {
+          "f": "Abonnement trimestriel",
+          "p": "❓ Non communiqué",
+          "a": "Idem mensuel",
+          "r": "À demander à l’accueil"
+        },
+        {
+          "f": "Abonnement annuel",
+          "p": "❓ Non communiqué",
+          "a": "Idem + éventuelles réductions",
+          "r": "Souvent plus avantageux"
+        },
+        {
+          "f": "Frais d’inscription",
+          "p": "❓ Variable",
+          "a": "Carte + inscription",
+          "r": "Parfois offerts en promo"
+        },
+        {
+          "f": "Cours collectifs",
+          "p": "❓ Inclus ou en option",
+          "a": "Selon formule",
+          "r": "À confirmer"
+        },
+        {
+          "f": "Accès libre",
+          "p": "✅ Inclus",
+          "a": "Pendant horaires d’ouverture",
+          "r": ""
+        }
+      ],
+      "excerpts": []
+    },
+    {
+      "name": "Sports Centre CEM Guinardó",
+      "lat": 41.4216,
+      "lng": 2.1759,
+      "address": "Carrer del Telègraf, Barcelona",
+      "offers": [
+        {
+          "f": "Quota Adult (26-64 ans)",
+          "p": "55,85 € / mois",
+          "a": "Piscine couverte, salle fitness, activités*",
+          "r": "Accès libre installations + activités dirigées générales (cemguinardo.cat)"
+        },
+        {
+          "f": "Quota Jove (16-25 ans)",
+          "p": "43,85 € / mois",
+          "a": "Même que ci-dessus",
+          "r": "Tarif jeune (cemguinardo.cat)"
+        },
+        {
+          "f": "Quota +65 ans",
+          "p": "34,86 € / mois",
+          "a": "Piscine, fitness, activités",
+          "r": "Tarif senior (cemguinardo.cat)"
+        },
+        {
+          "f": "Entrée ponctuelle – 1 jour",
+          "p": "≈ 11 €-15 € (indication)",
+          "a": "Accès au gym/piscine/jardin",
+          "r": "Tarif donné par utilisateurs en ligne (non officiel) (Reddit)"
+        }
+      ],
+      "excerpts": []
+    },
+    {
+      "name": "Synergym Barcelona – Fabra i Puig",
+      "lat": 41.4322,
+      "lng": 2.1869,
+      "address": "Fabra i Puig, Barcelona",
+      "offers": [
+        {
+          "f": "Cuota mensual standard",
+          "p": "≈ 19,99 € – 29,99 €",
+          "a": "Accès libre au gym + cours dirigés",
+          "r": "Prix standard variable selon promo et période (synergym.es)"
+        },
+        {
+          "f": "Cuota mensual premium",
+          "p": "≈ 36,99 € / mois",
+          "a": "Gym + cours + invitations + avantages",
+          "r": "Inclut accès multiclub et réductions sur services (synergym.es)"
+        },
+        {
+          "f": "Bonus “Starter” (offre ponctuelle)",
+          "p": "≈ 4,99 € / mois",
+          "a": "Option nutrition ou extras",
+          "r": "Service optionnel pour membres (synergym.es)"
+        },
+        {
+          "f": "Tarif journalière / hebdomadaire",
+          "p": "≈ 7,99 € – (selon centre)",
+          "a": "Accès ponctuel possible",
+          "r": "Existe pour certains clubs Synergym (Metrópoli)"
+        },
+        {
+          "f": "Frais de matrícula",
+          "p": "≈ 5,99 € – 19,99 €",
+          "a": "Paiement unique",
+          "r": "Variable selon club et promo (synergym.es)"
+        }
+      ],
+      "excerpts": []
+    },
+    {
+      "name": "Synergym Barcelona – Maragall",
+      "lat": 41.4291,
+      "lng": 2.1758,
+      "address": "Maragall, Barcelona",
+      "offers": [
+        {
+          "f": "Cuota mensual estándar (Basic)",
+          "p": "≈ 22,99 € / mois",
+          "a": "Accès gym + cours dirigés",
+          "r": "Prix de base pour l’accès au club* (wellhub.com)"
+        },
+        {
+          "f": "Cuota mensual Silver",
+          "p": "≈ 36,99 € / mois",
+          "a": "Gym + plus d’avantages (multiclub, invitations)",
+          "r": "Tarifs variables selon formules premium* (synergym.es)"
+        },
+        {
+          "f": "Cuota Premium / Multiclub",
+          "p": "Variable (plus élevé)",
+          "a": "Accès à plusieurs clubs Synergym",
+          "r": "Inclut avantages supplémentaires* (synergym.es)"
+        },
+        {
+          "f": "Frais d’inscription / options",
+          "p": "Variable / parfois promo",
+          "a": "Selon période",
+          "r": "Exemplaire : nutrition à 4,99 €/mois pour les adhérents* (synergym.es)"
+        },
+        {
+          "f": "Pase / pass 1 jour / semaine",
+          "p": "Possible selon club",
+          "a": "Accès ponctuel",
+          "r": "Disponible dans certains centres* (synergym.es)"
+        }
+      ],
+      "excerpts": []
+    },
+    {
+      "name": "Viva Gym (Meridiana)",
+      "lat": 41.4354,
+      "lng": 2.1881,
+      "address": "Avinguda Meridiana, Barcelona",
+      "offers": [
+        {
+          "f": "Cuota ONE (Club local)",
+          "p": "≈ 29,90 € / mois",
+          "a": "Accès au club Meridiana + 1 cours réservé/jour",
+          "r": "Sans engagement longue durée (tarif standard dans plusieurs clubs) (Consumidor Global)"
+        },
+        {
+          "f": "Cuota FLEX (zone)",
+          "p": "≈ ≈ 34,90 € / mois",
+          "a": "Accès aux clubs de la zone + 1 cours/jour + avantages",
+          "r": "Tarification flexible selon zone (vivagym.com)"
+        },
+        {
+          "f": "Cuota PRIME",
+          "p": "≈ ≈ 37 €+ / mois",
+          "a": "Accès à tous les VivaGyms + 2 cours réservés/jour",
+          "r": "Tarifs variables selon club et promo (vivagym.com)"
+        },
+        {
+          "f": "Pass 1 jour",
+          "p": "≈ 9 € – 10 €",
+          "a": "Accès pour 1 journée",
+          "r": "Disponible via site ou promos (Ebylife)"
+        },
+        {
+          "f": "Réductions / promos",
+          "p": "– 3 €",
+          "a": "Sur plans avec code promo étudiante",
+          "r": "Offre ponctuelle sans frais inscription (Studentfy)"
+        },
+        {
+          "f": "Frais d’inscription",
+          "p": "Variable / parfois gratuit",
+          "a": "Dépend des promos",
+          "r": "Certains clubs retirent la matrícula avec promo (Studentfy)"
+        }
+      ],
+      "excerpts": []
+    },
+    {
+      "name": "Viva Gym (Pegàs)",
+      "lat": 41.4317,
+      "lng": 2.1916,
+      "address": "Carrer del Pegàs, Barcelona",
+      "offers": [
+        {
+          "f": "Cuota ONE (club local)",
+          "p": "≈ 29,90 € / mois",
+          "a": "Accès au gym + cours (1/jour)",
+          "r": "Tarif standard “basique” sans engagement 🚫"
+        },
+        {
+          "f": "Cuota FLEX (zone)",
+          "p": "≈ 34,90 € / mois",
+          "a": "Accès clubs de la zone + plus d’avantages",
+          "r": "Plus souple si tu veux changer de VivaGym"
+        },
+        {
+          "f": "Cuota PRIME",
+          "p": "≈ 37 €+ / mois",
+          "a": "Accès à tous les clubs en Espagne-Portugal + cours",
+          "r": "Options maxi pour plusieurs clubs"
+        },
+        {
+          "f": "Pass 1 jour",
+          "p": "≈ 9 € – 10 €",
+          "a": "Accès journée complète",
+          "r": "Idéal pour tester sans abonnement"
+        },
+        {
+          "f": "Frais d’inscription",
+          "p": "Variable / souvent offert",
+          "a": "Selon promos",
+          "r": "Parfois réduit ou gratuit"
+        }
+      ],
+      "excerpts": []
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Carte concurrentielle – L’Orange Bleue (Live)</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css">
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<style>
+html,body{margin:0;height:100%;font-family:Arial}
+#map{height:100%;width:100%}
+#searchBox{position:fixed;top:15px;left:15px;z-index:1200;width:320px;padding:10px;border-radius:8px;border:1px solid #ccc;box-shadow:0 2px 10px rgba(0,0,0,.15);background:#fff}
+#panel{position:fixed;top:0;right:0;width:640px;height:100%;background:#fff;box-shadow:-5px 0 20px rgba(0,0,0,.35);padding:25px;overflow-y:auto;display:none;z-index:1100}
+.close-btn{float:right;font-size:20px;border:none;background:none;cursor:pointer}
+.badge{display:inline-block;padding:6px 10px;border-radius:6px;margin:6px 0;font-size:13px}
+.orange{background:#ffd2a6}
+.inside{background:#c8f7c5}
+.outside{background:#f7c5c5}
+table{width:100%;border-collapse:collapse;margin-top:15px;font-size:14px}
+th,td{border:1px solid #ddd;padding:8px;vertical-align:top}
+th{background:#ff6a00;color:white}
+h3{margin-top:22px}
+.small{font-size:12px;color:#555}
+#status{position:fixed;bottom:15px;left:15px;z-index:1200;background:#fff;padding:8px 10px;border-radius:8px;border:1px solid #ddd;box-shadow:0 2px 10px rgba(0,0,0,.10);font-size:12px}
+</style>
+</head>
+<body>
+<input id="searchBox" placeholder="Rechercher une salle..." />
+<div id="map"></div>
+<div id="panel"></div>
+<div id="status">Live: en attente…</div>
+
+<script>
+const POLL_MS = 8000; // mise à jour auto toutes les 8 secondes (sans recharger)
+let DATA = null;
+let DATA_HASH = "";
+let markers = [];
+let orangeMarker = null;
+let circle2km = null;
+let currentOpenName = null;
+
+const panel = document.getElementById("panel");
+const statusEl = document.getElementById("status");
+
+function closePanel(){ panel.style.display="none"; currentOpenName=null; }
+
+function renderTable(rows, title="Données détaillées (copie brute)"){
+  let h = `<h3>${title}</h3>
+  <table>
+    <tr>
+      <th>Élément / Formule</th>
+      <th>Prix / Donnée</th>
+      <th>Accès / Contenu</th>
+      <th>Remarques</th>
+    </tr>`;
+  (rows||[]).forEach(x=>{
+    h += `<tr>
+      <td>${x.f||""}</td><td>${x.p||""}</td><td>${x.a||""}</td><td>${x.r||""}</td>
+    </tr>`;
+  });
+  return h + "</table>";
+}
+
+function openGymPanel(g, opts={}){
+  const isOrange = !!opts.isOrange;
+  const ob = DATA.orange_bleue;
+  const d = isOrange ? null : (map.distance([ob.lat, ob.lng], [g.lat, g.lng]) / 1000).toFixed(2);
+  const inside = isOrange ? null : (parseFloat(d) <= 2);
+
+  panel.innerHTML = `
+    <button class="close-btn" onclick="closePanel()">✖</button>
+    <h2>${g.name}</h2>
+    ${isOrange ? `<span class="badge orange">Salle étudiée – Données complètes (sans synthèse)</span>` : ""}
+    <p><strong>Adresse :</strong><br>${g.address || ""}</p>
+    ${!isOrange ? `<p><strong>Distance depuis L’Orange Bleue :</strong> ${d} km</p>
+      <span class="badge ${inside ? "inside" : "outside"}">${inside ? "Dans le périmètre (≤ 2 km)" : "Hors périmètre (> 2 km)"}</span>` : ""}
+    ${renderTable(g.offers, "Données détaillées (copie brute)")}
+    ${(g.excerpts && g.excerpts.length) ? renderTable(g.excerpts.map(t=>({f:"Extrait",p:t,a:"",r:""})), "Extraits (copie brute)") : ""}
+    <p class="small">Mise à jour live: ce panneau se réactualise si le fichier gyms.json change.</p>
+  `;
+  panel.style.display="block";
+  currentOpenName = g.name;
+}
+
+const map = L.map("map").setView([41.4305, 2.1840], 13);
+L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png").addTo(map);
+
+function clearMarkers(){
+  markers.forEach(m => map.removeLayer(m));
+  markers = [];
+  if (orangeMarker) map.removeLayer(orangeMarker);
+  if (circle2km) map.removeLayer(circle2km);
+}
+
+function drawAll(filter=""){
+  clearMarkers();
+  const ob = DATA.orange_bleue;
+
+  orangeMarker = L.circleMarker([ob.lat, ob.lng], {radius: 13, fillColor:"#ff6a00", color:"#fff", weight:2, fillOpacity:1})
+    .addTo(map).bindTooltip("L’Orange Bleue");
+  orangeMarker.on("click", ()=>openGymPanel(ob, {isOrange:true}));
+
+  circle2km = L.circle([ob.lat, ob.lng], {radius:2000, color:"#ff6a00", fillOpacity:0.15}).addTo(map);
+
+  const list = (DATA.gyms||[]).filter(g => (g.name||"").toLowerCase().includes(filter.toLowerCase()));
+
+  list.forEach(g=>{
+    if (typeof g.lat !== "number" || typeof g.lng !== "number") return; // si pas de coords
+    const d = map.distance([ob.lat, ob.lng], [g.lat, g.lng]) / 1000;
+    const inside = d <= 2;
+
+    const m = L.circleMarker([g.lat, g.lng], {
+      radius: 8,
+      fillColor: inside ? "#2ecc71" : "#e74c3c",
+      color: "#fff",
+      weight: 2,
+      fillOpacity: 0.9
+    }).addTo(map).bindTooltip(g.name);
+
+    m.on("click", ()=>openGymPanel(g, {isOrange:false}));
+    markers.push(m);
+  });
+}
+
+function simpleHash(s){
+  // hash rapide (pas crypto) pour détecter un changement
+  let h = 0;
+  for (let i=0;i<s.length;i++) h = Math.imul(31, h) + s.charCodeAt(i) | 0;
+  return String(h);
+}
+
+async function poll(){
+  try{
+    const url = "gyms.json?ts=" + Date.now(); // cache-busting
+    const res = await fetch(url, {cache:"no-store"});
+    const txt = await res.text();
+    const h = simpleHash(txt);
+    if (h !== DATA_HASH){
+      DATA_HASH = h;
+      DATA = JSON.parse(txt);
+      statusEl.textContent = "Live: données mises à jour (" + new Date().toLocaleTimeString() + ")";
+      const filter = document.getElementById("searchBox").value || "";
+      drawAll(filter);
+
+      // si un panneau est ouvert, le rafraîchir sans fermer
+      if (currentOpenName){
+        if (currentOpenName === DATA.orange_bleue.name){
+          openGymPanel(DATA.orange_bleue, {isOrange:true});
+        } else {
+          const g = (DATA.gyms||[]).find(x=>x.name===currentOpenName);
+          if (g) openGymPanel(g, {isOrange:false});
+        }
+      }
+    } else {
+      statusEl.textContent = "Live: OK (" + new Date().toLocaleTimeString() + ")";
+    }
+  } catch(e){
+    statusEl.textContent = "Live: erreur de chargement gyms.json";
+  }
+}
+
+document.getElementById("searchBox").addEventListener("input", e=>{
+  if (!DATA) return;
+  drawAll(e.target.value || "");
+});
+
+// premier chargement + polling
+poll();
+setInterval(poll, POLL_MS);
+</script>
+</body>
+</html>
